@@ -1,0 +1,1 @@
+[{"nome":"alan","email":"delimasantos88@gmail.com","senha":"$2y$12$ChyLvYEvdkUwpW4IrtQayOn16TIvzgFVoIXn9ogPw2xj46sEaOUja","token":"72783a55f78ae7195b4ad3c815b94f56","ativo":false},{"nome":"alan","email":"delima20k@gmail.com","senha":"$2y$12$y.irkAm8oYIPBX4.HO5NmO4fuRYpZUup9AJGlhXMyCrpZkJxCdzzu","token":"5571d23ec5ddc4ec51f5d113e194359b","ativo":false}]
